@@ -1,6 +1,4 @@
-# Projektname
 
-**AI Rotoscope / Personen-Freistellung für Video mit transparentem Export**
 
 # 1. Ziel des Projekts
 
