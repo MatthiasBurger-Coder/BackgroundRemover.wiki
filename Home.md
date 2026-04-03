@@ -1,1 +1,1 @@
-Welcome to the BackgroundRemover wiki!
+[1. Ziel des Projekts](1. Ziel des Projekts)
