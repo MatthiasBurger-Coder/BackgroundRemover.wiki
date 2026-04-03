@@ -1,5 +1,3 @@
-Hier ist der **komplette Projektplan** auf Basis eurer bisherigen Erkenntnisse.
-
 # Projektname
 
 **AI Rotoscope / Personen-Freistellung für Video mit transparentem Export**
