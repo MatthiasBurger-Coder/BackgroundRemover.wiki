@@ -1,1 +1,1 @@
-[1. Ziel des Projekts](1.-Ziel des Projekts.md)
+[1. Ziel des Projekts](https://github.com/MatthiasBurger-Coder/BackgroundRemover/wiki/1.-Ziel-des-Projekts)
