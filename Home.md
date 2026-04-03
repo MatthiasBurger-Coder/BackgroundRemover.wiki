@@ -17,30 +17,7 @@ Technisch stützt sich das Projekt auf:
 * **Pandas + Matplotlib** für Messung, Benchmarks und Qualitätsanalyse
   SAM 2 ist offiziell für **promptbare Segmentierung in Bildern und Videos** ausgelegt, FastAPI bringt automatische interaktive API-Dokumentation mit, und Streamlit arbeitet mit einem **Rerun-Modell** plus Session State/Caching, was für ein internes Tool gut passt, aber sauber entworfen werden muss. ([[GitHub](https://github.com/facebookresearch/sam2?utm_source=chatgpt.com)][1])
 
-# 2. Produktvision
 
-
-
-# 3. Fachlicher Scope
-
-## Im Scope
-
-* Freistellung von Personen in Video
-* Halbautomatische Initialisierung per Prompt
-* Masken-Propagation über Videoframes
-* Motion-Schätzung zur Stabilisierung oder Beschleunigung
-* Preview vs. Final Render
-* Transparenter Export mit Alphakanal
-* Interne UI für Debugging und manuelle Korrekturen
-* API für Jobs, Status und Artefakte
-
-## Nicht im Scope für Phase 1
-
-* Vollautomatische universelle Objekterkennung aller Klassen
-* Hollywood-reife Haar-/Motion-Blur-Separation in jedem Grenzfall
-* Multi-User-Cloud-Betrieb mit verteilter Job-Queue
-* Mobile App
-* Komplettes Tracking beliebiger Accessoires ohne zusätzliche Logik
 
 # 4. Technische Leitentscheidungen
 
